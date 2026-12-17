@@ -1,0 +1,6 @@
+# ISOs grandes (2,3 GiB cada) não vão para o git; ficam no disco do polo.
+*.iso
+*.squashfs
+*.img
+*.qcow2
+*.raw
